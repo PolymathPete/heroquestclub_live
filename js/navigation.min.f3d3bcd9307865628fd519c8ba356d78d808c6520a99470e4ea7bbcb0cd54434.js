@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("menu-toggle"),t=document.getElementById("site-navigation");e&&t&&e.addEventListener("click",function(){const e=this.getAttribute("aria-expanded")==="true";t.classList.toggle("toggled"),this.setAttribute("aria-expanded",!e)})})
